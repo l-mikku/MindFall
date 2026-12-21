@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Explore mental health challenges, coping patterns, seek help and support and find resources for mental well-being.">
+    <title>Register/Login</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+<header>
+<nav class="navbar">
+    <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="testimonials.html">Testimonials</a></li>
+        <li><a href="challenges.html">Mental Health Challenges</a></li>
+        <li><a href="wellness.html">Self-care and Wellness</a></li>
+        <li><a href="contact.html">Find Help and Support</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+</nav>
+
+    <h1>Register</h1>
+</header>
+
+    <h2 class="register">Create your Account</h2>
+    <p class="quote2">Mindfall- a stronger mind is a healthier body</p>
+
+<form action="confirmation.html" method="GET" class="registration">
+    <fieldset>
+        <legend class="section">Personal information</legend>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="name" placeholder="Enter First Name" required><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="name" placeholder="Enter Last Name" required><br>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" max="100" placeholder="Enter age" required><br>
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender">
+                <option value="Female">Female</option>
+                <option value="Male">Male</option>
+                <option value="Prefer_not_say">Prefer to not say</option>
+            </select>
+    </fieldset>
+    <fieldset>
+        <legend class="section">Contact Information</legend>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br>
+        <label for="tel">Telephone:</label>
+        <input type="tel" id="tel" name="tel" placeholder="+1 (868)-123-4567" required><br>
+    </fieldset>
+
+    <fieldset>
+        <legend class="section">Account information</legend>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Create your username" minlength="4" maxlength="20" required><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Create your password" minlength="8" autocomplete="new-password" required>
+    </fieldset>
+
+<div class="buttons">
+    <button type="submit" class="form">Create Account</button>
+    <button type="reset" class="form">Clear</button>   
+</div>
+
+</form>
+<footer>
+
+   <ul>
+        <li><a href="https://www.instagram.com/mindfall_/" target="_blank"><img src="../images/instagram.jpg" alt="Instagram" class="social">Instagram</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100092091059155" target="_blank"><img src="../images/facebook.jpg" alt="Facebook" class="social">Facebook</a></li>
+    </ul>
+    <ul>
+        <li><p>Email us at:</p></li>
+        <li><a href="mailto:mindfall@gmail.com" class="mail">mindfall@gmail.com</a></li>
+        <li><p class="help">For immediate assistance, please contact our hotline:</p></li>
+        <li><a href="tel:+18684685463" class="tel">+1 (868)-468-5463</a></li>
+        <li><p class="help"><i>to get in contact with our hotline agents</i></p></li>
+    </ul>
+    <p class="copyright">&copy; 2026 MindFall. All rights reserved.</p>
+    <p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+            alt="Valid CSS!" />
+    </a>
+</p>
+
+</footer>
+</body>
+</html>
